@@ -7,7 +7,7 @@
     <link rel="stylesheet" href="{{ asset('css/studio.css') }}">
     @stack('styles')
 </head>
-<body>
+<body class="@yield('body-class')">
 
 @if(($activePromotion ?? null))
     <div class="topbar-promo">
